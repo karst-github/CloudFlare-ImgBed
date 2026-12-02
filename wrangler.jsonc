@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "assets": {
+    "directory": "./frontend-dist"
+  },
+  "d1_databases": [
+    {
+      "binding": "img_d1",
+      "database_id": "5c5072a2-c951-4a85-9366-0247dacc43eb"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "img_r2",
+      "bucket_name": "image"
+    }
+  ],
+}
